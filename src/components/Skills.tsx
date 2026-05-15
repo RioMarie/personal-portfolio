@@ -20,6 +20,13 @@ const techStack = [
   { label: 'Prompt Engineering', category: 'ai' },
   { label: 'OpenAI / Anthropic', category: 'ai' },
   { label: 'PHP (CodeIgniter)', category: 'language' },
+  { label: 'Python', category: 'language' },
+  { label: 'Flask', category: 'framework' },
+  { label: 'PostgreSQL', category: 'data' },
+  { label: 'JWT', category: 'tool' },
+  { label: 'Vite', category: 'tool' },
+  { label: 'Render', category: 'tool' },
+  { label: 'Vercel', category: 'tool' },
 ]
 
 const categoryColor: Record<string, string> = {

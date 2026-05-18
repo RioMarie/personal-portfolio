@@ -7,15 +7,16 @@ export default function Hero() {
         {/* Text */}
         <div className="order-2 md:order-1">
           <p className="text-coral text-sm tracking-widest uppercase mb-4 font-medium">
-            Front-End Engineer
+            Software Engineer
           </p>
           <h1 className="font-display text-5xl md:text-6xl leading-tight text-charcoal mb-6">
             Hi, I'm <span className="italic text-coral">Rio.</span>
           </h1>
           <p className="text-muted leading-relaxed mb-8 max-w-md">
-            Front-end engineer with 2+ years of experience who consistently
-            operates beyond the technical brief. I own things end-to-end, move
-            fast, and do my best work when trusted with real responsibility.
+            Software Engineer strong focused on Front-end engineering with 3
+            years of experience who consistently operates beyond the technical
+            brief. I own things end-to-end, move fast, and do my best work when
+            trusted with real responsibility.
           </p>
           <div className="flex flex-wrap gap-4 items-center">
             <a

@@ -1,13 +1,14 @@
 const jobs = [
   {
-    role: "Front-End Engineer",
+    role: "Software Engineer",
     company: "ClinkIT Solutions",
     period: "2024 – Present",
     highlights: [
-      "Owned ~50% of front-end modules for an enterprise FMCG performance monitoring app (Angular/TypeScript, 50–200 active users)",
+      "Owned ~50% of front-end modules for an enterprise FMCG performance monitoring app (Angular,TypeScript, NgRx, 50–200 active users)",
       "Resolved offline data challenges via IndexedDB, eliminating client-reported connectivity issues",
       "Managed 3 UAT cycles — coordinating with client stakeholders and translating feedback into solutions",
-      "Designed & built a public launch website and Manager Portal for an AI-powered restaurant platform (React, Tailwind)",
+      "Designed & built a public launch website for an international client",
+      "Built, designed, and gathered requirements for a Restaurant Manager Portal using (Angular, TypeScript, Touch-based first experience) for an AI-powered restaurant platform.",
       "Built UI for a conversational AI chat app enabling natural-language queries against company data",
       // 'Co-led technical interviews for 3 React developer candidates',
       "Contributed to client proposals and scoping work alongside account managers to bridge the gap between technical feasibility and business requirements.",

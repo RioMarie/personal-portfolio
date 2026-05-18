@@ -37,7 +37,7 @@ const projects: Project[] = [
     title: "Kanbi",
     subtitle: "Full-Stack Side Project",
     description:
-      "A Trello-inspired kanban board app with full board, list, and card management. Built with a Python/Flask REST API, PostgreSQL, JWT authentication, and a React + TypeScript frontend.",
+      "A Trello-inspired kanban board app with full board, list, and card management. Built with a Python/Flask REST API, PostgreSQL, JWT authentication, and a React + TypeScript + Vite frontend.",
     tags: [
       "React",
       "TypeScript",
